@@ -1,0 +1,11 @@
+import pandas as pd
+df = pd.read_csv("data/raw/sales.csv")
+print(df.head())
+print('Shape: ')
+print(df.shape)
+print('Columns: ')
+print(df.columns)
+print('The data types are: ')
+print(df.dtypes)
+print('Lets see the information we have: ')
+print(df.info())
